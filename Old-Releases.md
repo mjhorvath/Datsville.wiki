@@ -6,10 +6,6 @@
 * TE = Tore Eriksson
 * JVZ = John VanZwieten
 
-### Michael Horvath (offline, created 2020-03-08)
-
-* [datsville_ol_rev001]()
-
 ### Michael Horvath (GitHub, created 2019-08-01)
 
 * [datsville_gh_rev498](https://filedn.com/lTeuAqqa2Ot8s9VbTX5MDTJ/Datsville/datsville_gh_rev498.zip)
