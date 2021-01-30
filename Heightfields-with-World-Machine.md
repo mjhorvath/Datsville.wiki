@@ -1,4 +1,4 @@
-Current steps I use to create heightmaps using World Machine and import them into LDraw.
+Current steps I use to create heightmaps using [World Machine](https://www.world-machine.com/) (free version) and [MeshLab](https://www.meshlab.net/) and import them into LDraw.
 
 
 ## For regular "smooth" terrain
