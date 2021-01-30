@@ -48,9 +48,9 @@ Current steps I use to create heightmaps using [World Machine](https://www.world
 ## For a "stand-in" version of the terrain
 
 1. By "stand-in" I mean a version that is easier to work with as opposed to looking pretty. E.g. not the final version.
-1. Use "terrain_splitter.js" to split the mesh into 16 pieces. It is located in the "helper_scripts" folder. There should be some batch files in the same folder or in the parent folder that can be edited to do this job.
-1. Use "terrain_colorer.js" on the sixteen pieces to alternately color each triangle. It is located in the "helper_scripts" folder. There should be some batch files in the same folder or in the parent folder that can be edited to do this job.
-1. Use "Edger2.exe" to add edge lines around contiguous areas. There should be some batch files in the "helper_scripts" folder or in the parent folder that can be edited to do this job.
+1. Use "terrain_splitter.js" to split the mesh into 16 pieces. It is located in the "helper_scripts" folder. There should be some batch files in the same folder or in the parent folder that can be modified to do this job.
+1. Use "terrain_colorer.js" on the sixteen pieces to alternately color each triangle. It is located in the "helper_scripts" folder. There should be some batch files in the same folder or in the parent folder that can be modified to do this job.
+1. Use "Edger2.exe" to add edge lines around contiguous areas. There should be some batch files in the "helper_scripts" folder or in the parent folder that can be modified to do this job.
 
 
 ## Clamps and masks
