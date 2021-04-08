@@ -180,6 +180,7 @@
 
 1. Write a script to populate a terrain mesh with trees. Unfortunately, this would likely have the effect of killing performance just like the corn fields in the current model state.
 1. The "terrain_studder" program only works properly with meshes that are scaled to regular studs and plates, not baseplates. I need to come up with some way to cast a ray at the terrain instead of relying on triangle vertices to figure out whether the terrain is flat.
+1. The current terrain model is scaled in the LDR file. Should regenerate the mesh at the correct scale instead.
 
 
 ## POV-Ray
