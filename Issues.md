@@ -4,7 +4,7 @@ Further development of Datsville has stalled somewhat mainly due to the size of 
 	1. POV-Ray requires at least 16 GiB of RAM to process and render the model currently.
 	2. LDView requires several minutes to fully load Datsville into memory even on a modern computer.
 	1. In LDView I get framerates in the single digits when viewing Datsville. Sometimes less than 1 FPS.
-	2. I've tried converting Datsville to OBJ and loading it in Blender. The program simply crashes.
+	2. I've tried converting Datsville to OBJ and loading it into Blender. The program simply crashes.
 2. Datsville's physical dimensions are large.
 	1. In LDView the camera movement controls become less responsive when the camera distances are huge.
 	2. LDCad draws coincident surfaces at large camera distances.
