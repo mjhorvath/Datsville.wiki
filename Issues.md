@@ -4,7 +4,7 @@ Further development of Datsville has stalled due to the size of the model causin
 	1. POV-Ray requires at least 16 GiB of RAM to process the model currently.
 	1. LDView requires several minutes to load Datsville into memory even on a modern computer.
 1. Datsville's physical dimensions are large.
-	1. In LDView the camera movement controls become less sensitive at large distances.
+	1. In LDView the camera movement controls become less responsive when the camera distances are large.
 	1. LDCad draws coincident surfaces at large distances.
 	1. LeoCAD's draw distance is too small for Datsville.
 1. Datsville is made of many, many polygons.
