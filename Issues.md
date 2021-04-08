@@ -12,4 +12,4 @@ Further development of Datsville has stalled due to the size of the model causin
 
 Additionally:
 
-1. MLCad does not support nested MPD files. It will throw an error each time it encounters one. (Leading to potentially dozens of dialog windows popping up.)
+1. MLCad does not support nested MPD files. It will throw an error and complain each time it encounters one. (Leading to potentially dozens of dialog windows popping up.)
