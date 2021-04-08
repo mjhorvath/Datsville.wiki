@@ -2,7 +2,7 @@ Further development of Datsville has stalled due to the size of the model and a 
 
 1. Datsville's file size is large.
 	1. POV-Ray requires at least 16 GiB of RAM to process and render the model currently.
-	1. LDView requires several minutes to load Datsville into memory even on a modern computer.
+	1. LDView requires several minutes to fully load Datsville into memory even on a modern computer.
 1. Datsville's physical dimensions are large.
 	1. In LDView the camera movement controls become less responsive when the camera distances are large.
 	1. LDCad draws coincident surfaces at large camera distances.
