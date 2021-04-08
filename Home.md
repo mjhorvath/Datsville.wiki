@@ -9,6 +9,7 @@ Welcome to the Datsville wiki!
 * [Helper Scripts](https://github.com/mjhorvath/Datsville/wiki/Helper-Scripts)
 * [Interactive Town Map](https://mjhorvath.github.io/Datsville/docs/interactive-town-map/interactive-town-map.html)
 * [Links](https://github.com/mjhorvath/Datsville/wiki/Links)
+* [Issues](https://github.com/mjhorvath/Datsville/wiki/Issues)
 * [Lost Models](https://github.com/mjhorvath/Datsville/wiki/Lost-Models)
 * [Model Changes](https://github.com/mjhorvath/Datsville/wiki/Model-Changes)
 * [Model Table](https://mjhorvath.github.io/Datsville/docs/model-table/model-table.html)
