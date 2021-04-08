@@ -14,4 +14,4 @@ Additionally:
 
 1. MLCad does not support nested MPD files. It will throw an error and complain each time it encounters one. (Leading to potentially dozens of dialog windows popping up.)
 
-Fortunately, Datsville is built in sections and layers, so you can edit different portions of the model separately. But editing and viewing the models as a whole is still hard.
+Fortunately, Datsville is built in sections and layers, so you can edit different portions of the model separately. But editing and viewing the model as a whole is still very hard.
