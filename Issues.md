@@ -6,6 +6,10 @@ Further development of Datsville has stalled due to the size of the model causin
 1. Datsville's physical dimensions are large.
 	1. In LDView the camera movement controls become less responsive when the camera distances are large.
 	1. LDCad draws coincident surfaces at large camera distances.
-	1. LeoCAD's camera draw distance is too small for Datsville. Parts of the model get clipped and are invisible.
+	1. LeoCAD's camera draw distance is too small for Datsville. Large parts of the model get clipped and are invisible.
 1. Datsville is made of many, many polygons.
 	1. In LDView I get framerates in the single digits. Sometimes less than 1 FPS.
+
+Additionally:
+
+1. MLCad does not support nested MPD files. It will complain and throw errors when loading Datsville.
