@@ -10,9 +10,11 @@ Further development of Datsville has stalled due to the size of the model and a 
 	4. MLCad's camera controls are wonky in the isometric view. This becomes an issue with large models.
 3. Datsville is made of many, many polygons.
 	1. In LDView I get framerates in the single digits when viewing Datsville. Sometimes less than 1 FPS.
+	2. I've tried converting Datsville to OBJ and loading it in Blender. The program simply crashes.
 
 Additionally:
 
 4. MLCad does not support nested MPD files. It will throw an error and complain each time it encounters one. (Leading to potentially dozens of dialog windows that you have to click through.)
+5. Program #1 may have features A, B and C. Program #2 may have features D and E. Program #3 may have features F and G. It's very frustrating juggling all the different programs. For a large project this is *a lot* of extra busy work.
 
 Fortunately, Datsville is built in sections and layers, so you can edit different portions of the model separately. But editing and viewing the model as a whole is still very difficult.
