@@ -1,4 +1,4 @@
-Further development of Datsville has stalled due to the size of the model and a variety of issues with editing and rendering software:
+Further development of Datsville has stalled somewhat mainly due to the size of the model and the issues this causes with editing and rendering software.
 
 1. Datsville's file size is large.
 	1. POV-Ray requires at least 16 GiB of RAM to process and render the model currently.
