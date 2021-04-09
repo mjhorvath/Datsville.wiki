@@ -7,7 +7,7 @@ Further development of Datsville has stalled somewhat mainly due to the size of 
 	2. I've tried converting Datsville to OBJ format and loading it into Blender. The program simply crashes.
 2. Datsville's physical dimensions are large.
 	1. In LDView the camera controls become less responsive when the camera distances are huge.
-	2. LDCad draws coincident surfaces at large camera distances.
+	2. LDCad draws coincident surfaces at large distances.
 	3. LeoCAD's camera draw distance is too small for Datsville. Large parts of the model get clipped and become invisible.
 	4. MLCad's camera controls are wonky inside the isometric view. This becomes an issue for very large models.
 3. Additionally.
