@@ -196,7 +196,7 @@
 1. Focal blur.
 1. Use a texture for the sky and lighting.
 1. Use a Cray supercomputer to render the scene! :)
-1. I have updated the file names to a new revision naming scheme, but not yet the object identifiers inside those files. The scenes won't render until I do.
+1. I have updated the file names to a new revision naming scheme, but not yet the object identifiers inside those files.
 
 
 ## Other
