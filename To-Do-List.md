@@ -49,7 +49,7 @@
 1. <s>The city needs fire hydrants.</s>
 1. <s>There are still some TLG-designed or inspired models that (unfortunately) need to be removed.</s>
 1. <s>I am thinking about changing the asphalt color from black to dark gray, and the sidewalk color from white to light gray. Those colors would look a little more urban or more realistic. But I'm not sure an urban look is really desirable. Note also that the earliest designs for Datsville featured black roads with white sidewalks.</s>
-1. I would like to add a model of a super giant tree somewhere.
+1. I would like to add a model of a very giant tree somewhere.
 1. Baseball field needs spotlights and a fence surrounding the outfield. [fence is done]
 1. <s>One-way streets need two traffic signals facing the same direction at intersections since both lanes are going in the same direction.</s>
 1. <s>A lot of sub-models are "inlined", which is a bad thing as they are better left as MPDs. Need to obtain the original models or reverse this inlining if possible.</s> [caveat: MLCAD doesn't like nested MPDs.]
@@ -57,7 +57,7 @@
 1. <s>I'm not real happy with block #8 where the university once stood. It needs to be made more parklike.</s>
 1. <s>There may be too many streetlights in Datsville. I should at least try to use single-bulb lamps instead of double.</s> [I have switched to using single bulb lamps]
 1. <s>Train tracks should be bumped up a little more in height.</s>
-1. I'm not real happy with how the city depot and airport turned out. They seem crude and boring, except for the runway which is nice.
+1. I'm not real happy with how the city depot and airport turned out. They seem crude and boring, except for the airport runway which turned out nice.
 1. <s>Streets should be broken down into smaller modular sections to make it possible to add crosswalks, road markers, and other road paint. will need to be done when implementing driveways anyway.</s>
 1. <s>Maybe make two railroad lines for the whole length through the city. Attach a train station to both lines.</s>
 1. The airport is too close to the city. Move it farther away and build a road leading up to it.
@@ -68,7 +68,7 @@
 1. <s>Each model and sub-model needs to have the proper software license attached to it.</s> [sub-models not done yet]
 1. <s>The tag 'Unofficial Model' needs to be replaced with 'Unofficial Datsville Model' in each model and sub-model.</s>
 1. Some artist tags in models and sub-models remain blank and should be filled. [sub-models not done yet]
-1. Buildings with open backs should be closed, IMO. But I also don't want to deviate from the original artist's intent. Dilemma.
+1. Buildings with open backs should be closed, IMO. But I also don't want to deviate from the original creator's vision. Dilemma.
 1. Add light sources to all models for night-time renders. [but this will increase render time x1000]
 1. <s>Adjust the scene so that y = 0 is at the grass/sidewalk surface instead of the road surface.</s>
 1. <s>The town hall uses illegal baseplate placement for floors.</s> [still need to build new replacement floors, however]
@@ -106,10 +106,10 @@
 1. The model "building_024_andershouse.ldr" is missing a few bricks.
 1. <s>Replace one of the two identical bridges with another bridge model.</s>
 1. <s>Rocky baseplates need to be thickened by 8 LDU so they are the same height as the areas surrounding them.</s>
-1. Rocky baseplates should be replaced with regular bricks. I want to steer away from using any contoured baseplates at all.
+1. Rocky baseplates should be replaced with regular bricks. I want to steer away from using any contoured baseplates if at all possible.
 1. <s>Office building should have solar panels instead of gardens on top.</s>
 1. The train looks like it's electrically powered. Need power lines for the train.
-1. Curved road tiles should maybe have a narrower sidewalk that follows the contour of the curve, and leaves the rest as grass.
+1. Curved road tiles should maybe have a narrower sidewalk that follows the shape of the curve, and leaves the rest as grass.
 1. <s>Should maybe create custom SNOT sidewalks for the area around the Town Hall since the building is so large.</s> [no longer necessary]
 1. <s>Name the streets and add the names to the traffic lights and street signs.</s>
 1. Airplane hangar needs a roof. I saw photos of the physical model the LDraw model is based upon, and it had a roof on it.
@@ -127,22 +127,21 @@
 1. Some of the longer parking lots need arrows painted on them to indicate which direction to enter and exit. [partially completed]
 1. <s>The slopes used in railroad crossings are not wide enough to fully cover the SNOT roads. Maybe I can use large tiles attached to hinges instead? 6x6 seems to be the largest tile brick.</s>
 1. Once more people start submitting residential buildings, maybe move the mining facility outside of town, and put the new buildings in the location it once occupied.
-1. Need power lines and utility poles. Need to figure out a realistic route through the town for the power lines too.
+1. Need power lines and utility poles. Need to figure out a realistic route that the power lines should follow.
 1. <s>Shopping center may need to be rotated 180 degrees.</s>
 1. <s>Road by shopping center has a few missing bricks.</s>
 1. <s>Buddhist temple should be lowered 1 plate.</s> [Added some rounded plates below the statues instead.]
 1. <s>Guards and priest at Buddhist temple are misaligned.</s>
 1. <s>Foul line posts on baseball field should be exactly in line with white foul lines.</s>
 1. <s>Bike path may be misaligned. Need to double-check. The rest stop in the rennaissance park is off by a bit compared to the path too.</s>
-1. Clear some space in the corn fields around the buffalo. Maybe create a meandering path of trampled corn too.
+1. Clear some space in the corn field around the buffalo. Maybe create a meandering path of trampled corn.
 1. Grass should maybe be 1 plate higher than sidewalks.
 1. Radio tower needs cables/lines and maybe some dishes.
 1. <s>Bicyclist needs to be moved over 1/2 a stud.</s>
 1. <s>The bait shop may not be aligned correctly with the surrounding terrain. Need to double check.</s>
-1. The light blue river plates should maybe be flush with the medium blue river plates.
 1. <s>Pieces in the new diagonal SNOT road model overlap the regular SNOT road models when joining them.</s>
 1. <s>The sidewalks and driveways use a light bluish gray color, whereas most buildings just use a light gray color. These two colors don't match very well.</s>
-1. Crosswalks/sidewalks should be made wheelchair accessible. Mike Gallagher has made some SNOT road models that are like this.
+1. Crosswalks/sidewalks should be made wheelchair accessible. Mike Gallagher has made some SNOT roads that are like this.
 1. There need to be more fire hydrants.
 1. <s>Should put traffic into zones, just like streets.</s>
 1. <s>Some of the baseball players are clipping into the ground.</s>
@@ -153,9 +152,9 @@
 1. <s>Animal exhibit uses some illegal construction techniques. It is also in a bad location outside of town. Fix the issues, and move it next to the stadium and temple maybe.</s>
 1. <s>Move the Buddhist temple closer to the edges of the lot.</s> [done]
 1. <s>Maybe move the habidome across the river near where the animal exhibit is currently.</s> [done]
-1. Blue bulldozer should have rocks in shovel.
+1. <s>Blue bulldozer should have rocks in shovel.</s>
 1. <s>Maybe move Anders's house to where the habidome is now.</s> [decided to leave the building as it is]
-1. Would like to repurpose the domed police station as Space Command or something, but I don't have permission of the original artist.
+1. Would like to repurpose the domed police station as Space Command or something, but I don't have permission of the original creator.
 1. Habidome needs a path leading up to it through the corn.
 1. <s>Umpire is clipping into the bleachers.</s>
 1. <s>Bleachers by baseball field are too long.</s>
@@ -164,16 +163,18 @@
 1. Stadium needs some spectators.
 1. <s>Lot attached to gas station should use the SNOT road corners instead of the rounded plate.</s>
 1. <s>Place an alligator on the sand bar in the middle of the river.</s>
-1. Boats may be floating above river surface. Need to double check.
-1. Maybe switch to SP05 of Mike Gallagher's SNOT roads if possible.
-1. Maybe replace curved drive near statium with an additional parking lot.
+1. <s>Boats may be floating above river surface. Need to double check.</s>
+1. Maybe switch to version SP05 of Mike Gallagher's SNOT roads if possible.
+1. Maybe replace curved drive near stadium with an additional parking lot.
 1. <s>One of the white painted homes is used twice.</s>
 1. <s>Move the belvedere to one of the parks.</s>
 1. <s>SNOT roads need technic pins to hold themselves together.</s>
 1. <s>Replace all "neutral" coloring on vehicles and pedestrians with actual colors.</s> [I deleted some duplicates with passengers in them instead of replacing them]
 1. Remove street lamps from around mining storage facility.
 1. Pedestrian walk light signals don't always match the actual crosswalks.
-1. Streets should be painted with solid line where cars are supposed to stop at a traffic light.
+1. <s>Streets should be painted with solid line where cars are supposed to stop at a traffic light.</s>
+1. Want a foot bridge connecting parks on both sides of the river.
+1. Need curved rail pieces with track ballast underneath.
 
 
 ## Terrain
