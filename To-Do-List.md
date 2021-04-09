@@ -175,6 +175,7 @@
 1. <s>Streets should be painted with solid line where cars are supposed to stop at a traffic light.</s>
 1. Want a foot bridge connecting parks on both sides of the river.
 1. Need curved rail pieces with track ballast underneath.
+1. Can I texture map the terrain?
 
 
 ## Terrain
