@@ -175,7 +175,7 @@
 1. <s>Streets should be painted with solid line where cars are supposed to stop at a traffic light.</s>
 1. Want a foot bridge connecting parks on both sides of the river.
 1. Need curved rail pieces with track ballast underneath.
-1. Can I texture map the terrain?
+1. Skate park.
 
 
 ## Terrain
@@ -183,6 +183,7 @@
 1. Write a script to populate a terrain mesh with trees. Unfortunately, this would likely have the effect of killing performance just like the corn fields in the current model state.
 1. The "terrain_studder" program only works properly with meshes that are scaled to regular studs and plates, not baseplates. I need to come up with some way to cast a ray at the terrain instead of relying on triangle vertices to figure out whether the terrain is flat.
 1. The current terrain model is scaled in the LDR file. Should regenerate the mesh at the correct scale instead.
+1. Can I texture map the terrain?
 
 
 ## POV-Ray
@@ -195,6 +196,7 @@
 1. Focal blur.
 1. Use a texture for the sky and lighting.
 1. Use a Cray supercomputer to render the scene! :)
+
 
 ## Other
 
