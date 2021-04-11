@@ -176,6 +176,7 @@
 1. Want a foot bridge connecting parks on both sides of the river.
 1. Need curved rail pieces with track ballast underneath.
 1. Skate park.
+1. Red fence around airport should be facing inward.
 
 
 ## Terrain
