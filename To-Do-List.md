@@ -1,11 +1,11 @@
 ## Project
 
-1. Get licensing permission from the original artists for the various models. (CC BY-SA is preferred, but public domain is okay too.) 
+1. Get licensing permission from the original creators for the various models. (CC BY-NC-SA is preferred, but public domain is okay too.) 
 1. Determine if any additional model/sub-model organizational steps are needed. 
 1. Create a collection of helper scripts to make it easy to generate renderings, animations, panoramas and so forth using POV-Ray and/or other modeling/rendering packages. 
 1. Streamline the model submission process so that new content can be added quickly and easily. 
-1. Create one or more virtual Web tours, a role-playing game, or an interactive map. (Maybe a cross between SimCity and isometric Google Maps?)
-1. Convert my WScript tools to Python so that people don't need MS Windows to run them. There may be a speed boost too.
+1. <s>Create one or more virtual Web tours, a role-playing game, or an interactive map.</s> (Maybe a cross between SimCity and Google Maps?)
+1. Convert the WScript tools to Python so that people don't need MS Windows to run them. There may be a speed boost too.
 1. Maybe switch to a non-commercial license.
 
 
@@ -101,7 +101,7 @@
 1. <s>Shopping center and pizza place parking lots should be converted to SNOT like the other roads.</s>
 1. <s>Shopping center should be raised by 8 LDU.</s>
 1. <s>Parking lot areas should be SNOT like MG's SNOT roads.</s>
-1. Maybe replace "building_024_andershouse.ldr" since it is out-of-scale. But you could argue the post office is out-of-scale too.
+1. Maybe replace "building_024_andershouse.ldr" since it is out-of-scale. But you could argue buildings like the post office are out-of-scale too.
 1. <s>Or, scale "building_024_andershouse.ldr" up to its correct size/scale.</s> [decided not to]
 1. The model "building_024_andershouse.ldr" is missing a few bricks.
 1. <s>Replace one of the two identical bridges with another bridge model.</s>
@@ -120,13 +120,13 @@
 1. Use flat, wide, grassy, tall or short SNOT parking lots? [see the studies folder for examples]
 1. Airport is maybe too long. Ideally you should be able to wind a road around the outside of it.
 1. Need to map out and plan the actual bus routes, then update the positions of the bus stops accordingly.
-1. Phase out European-style road signs in favor of custom non-TLG American-style road signs, or vice versa.
+1. Phase out European-style road signs in favor of custom non-TLG American-style road signs (or vice versa).
 1. Maybe there is some way to have SNOT roads that are 8 LDU below the ground level. Maybe. But that would eliminate the nice yellow edge lines along curbs.
 1. <s>Maybe there is a compromise between the current wide streets and sidewalks and Datsville's earlier narrow streets and sidewalks. For instance, the sidewalk widths could be reduced to a width of 4 studs. Maybe. This would require reorienting all the buildings and adding strips of grass to fill the new space. It would also leave weird "hooks" at some intersections, such as where a street meets a parking lot.</s>
 1. <s>I kind of think the larger version of the habidome looks better than the small one.</s> [changed my mind]
 1. Some of the longer parking lots need arrows painted on them to indicate which direction to enter and exit. [partially completed]
 1. <s>The slopes used in railroad crossings are not wide enough to fully cover the SNOT roads. Maybe I can use large tiles attached to hinges instead? 6x6 seems to be the largest tile brick.</s>
-1. Once more people start submitting residential buildings, maybe move the mining facility outside of town, and put the new buildings in the location it once occupied.
+1. Once more people start submitting residential buildings, maybe move the mining facility outside of town, and put the new buildings in the location it currently occupies.
 1. Need power lines and utility poles. Need to figure out a realistic route that the power lines should follow.
 1. <s>Shopping center may need to be rotated 180 degrees.</s>
 1. <s>Road by shopping center has a few missing bricks.</s>
