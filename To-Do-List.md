@@ -204,3 +204,4 @@
 
 1. Maybe add a "minimap" showing your position to the high resolution render page.
 1. Double check how high resolution render page behaves on touchscreen devices.
+1. Need to write a tool that can join all sub-models of one of the top layers and then split them again depending on the sub-models' coordinates.
