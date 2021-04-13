@@ -186,7 +186,7 @@
 1. The "terrain_studder" program only works properly with meshes that are scaled to regular studs and plates, not baseplates. I need to come up with some way to cast a ray at the terrain instead of relying on triangle vertices to figure out whether the terrain is flat.
 1. The current terrain model is scaled vertically in the LDR file. Should regenerate the mesh at the correct scale instead.
 1. Can I texture map the terrain?
-1. The terrain is currently translated by -2400 units in the X direction. I should leave the terrain at <0,0,0> and translate the town objects by +2400 units instead.
+1. The terrain is currently translated by -2400 units in the X direction. I should leave the terrain at <0,0,0> and translate all the town objects by +2400 units in the X direction instead.
 
 
 ## POV-Ray
