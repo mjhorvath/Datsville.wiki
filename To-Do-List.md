@@ -177,7 +177,7 @@
 1. Need curved rail pieces with track ballast underneath.
 1. Skate park.
 1. Red fence around airport should be facing inward.
-1. Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too.
+1. Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too. Would need a way to prevent numbers from overlapping.
 
 
 ## Terrain
