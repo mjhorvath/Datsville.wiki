@@ -76,7 +76,7 @@
 1. <s>Bike paths need to be moved a little to align with the tile grid.</s>
 1. <s>Fire hydrants, trash cans and bus stops need to be aligned with the tile grid.</s>
 1. <s>Move fire hydrants etc. to overlayer.</s>
-1. <s>Move streetsigns to overlayer.</s>
+1. <s>Move street signs to overlayer.</s>
 1. <s>Copy temple trees to a new type of tree.</s>
 1. <s>Runway needs blinky lights.</s>
 1. <s>Airport runway is too narrow.</s>
@@ -133,7 +133,7 @@
 1. <s>Buddhist temple should be lowered 1 plate.</s> [Added some rounded plates below the statues instead.]
 1. <s>Guards and priest at Buddhist temple are misaligned.</s>
 1. <s>Foul line posts on baseball field should be exactly in line with white foul lines.</s>
-1. <s>Bike path may be misaligned. Need to double-check. The rest stop in the rennaissance park is off by a bit compared to the path too.</s>
+1. <s>Bike path may be misaligned. Need to double-check. The rest stop in the renaissance park is off by a bit compared to the path too.</s>
 1. Clear some space in the corn field around the buffalo. Maybe create a meandering path of trampled corn.
 1. Grass should maybe be 1 plate higher than sidewalks.
 1. Radio tower needs cables/lines and maybe some dishes.
@@ -177,6 +177,7 @@
 1. Need curved rail pieces with track ballast underneath.
 1. Skate park.
 1. Red fence around airport should be facing inward.
+1. Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too.
 
 
 ## Terrain
