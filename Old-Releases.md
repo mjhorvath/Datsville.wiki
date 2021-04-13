@@ -1,11 +1,11 @@
 ### Revision codes
 
-* GH2 = Michael Horvath (GitHub again)
-* GH = Michael Horvath (GitHub)
-* SF = Michael Horvath (SourceForge)
-* GC = Michael Horvath (Google Code)
-* TE = Tore Eriksson
-* JVZ = John VanZwieten
+* rev006.xxx or GH2 = Michael Horvath (GitHub again)
+* rev005.xxx or GH = Michael Horvath (GitHub)
+* rev004.xxx or SF = Michael Horvath (SourceForge)
+* rev003.xxx or GC = Michael Horvath (Google Code)
+* rev002.xxx or TE = Tore Eriksson
+* rev001.xxx or JVZ = John VanZwieten
 
 ### Michael Horvath (GitHub, created 2020-12-26)
 
