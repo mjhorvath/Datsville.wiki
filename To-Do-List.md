@@ -1,11 +1,10 @@
 ## Project
 
-1. Get licensing permission from the original creators for the various models. (CC BY-NC-SA is preferred, but public domain is okay too.) 
+1. Get licensing permission from all of the original model creators. (CC BY-NC-SA is preferred, but public domain is okay too.) 
 1. Determine if any additional model/sub-model organizational steps are needed. 
 1. Create a collection of helper scripts to make it easy to generate renderings, animations, panoramas and so forth using POV-Ray and/or other modeling/rendering packages. 
 1. Streamline the model submission process so that new content can be added quickly and easily. 
-1. <s>Create one or more virtual Web tours, a role-playing game, or an interactive map.</s> (Maybe a cross between SimCity and Google Maps?)
-1. Maybe switch to a non-commercial license.
+1. Create one or more virtual Web tours, a role-playing game, or an interactive map. [I started created an interactive town map and a CRPG in RPG Maker]
 
 
 ## Models
