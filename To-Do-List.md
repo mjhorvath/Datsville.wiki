@@ -38,7 +38,7 @@
 1. <s>Replace petrol station's baseplates with SNOT roads.</s>
 1. <s>The cell tower looks more like a tornado siren. Repurpose and rename?</s>
 1. Make sure all "boxed" parts have edge lines. It's possible Tore Eriksson's boxed parts all had edge lines, and that I overrode them with my own edge line-less parts mistakenly.
-1. Need to consider again which versions of Mike Gallagher's SNOT roads to use. He has created several designs. Some versions feature blue wheelchair ramps for instance.
+1. Need to consider again which versions/revisions of Mike Gallagher's SNOT roads to base ours upon. He has created several. Some versions feature blue wheelchair ramps for instance.
 1. <s>Baseball players are missing from the baseball field.</s>
 1. <s>The grocery store needs some parking spaces.</s>
 1. <s>Not sure what "t04i1304.dat" and "t04o1304.dat" are for. Can they be safely deleted?</s>
