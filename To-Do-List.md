@@ -175,7 +175,7 @@
 1. <s>Streets should be painted with solid line where cars are supposed to stop at a traffic light.</s>
 1. Want a foot bridge connecting parks on both sides of the river.
 1. <s>Need curved rail pieces with track ballast underneath.</s>
-1. Skate park in industrial area.
+1. Want a skateboard park in industrial area.
 1. <s>Red fence around airport should be facing inward.</s>
 1. Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too. Would need a way to prevent numbers from overlapping.
 1. Rail parts use regular light and dark gray instead of bluish light and dark gray.
