@@ -106,7 +106,7 @@
 1. The model "building_024_andershouse.ldr" is missing a few bricks.
 1. <s>Replace one of the two identical bridges with another bridge model.</s>
 1. <s>Rocky baseplates need to be thickened by 8 LDU so they are the same height as the areas surrounding them.</s>
-1. Rocky baseplates should be replaced with regular bricks. I want to steer away from using any contoured baseplates if at all possible.
+1. Rocky baseplates should be replaced with regular bricks. I want to steer away from using any contoured baseplates at all if possible.
 1. <s>Office building should have solar panels instead of gardens on top.</s>
 1. The train looks like it's electrically powered. Need power lines for the train.
 1. Curved road tiles should maybe have a narrower sidewalk that follows the shape of the curve, and leaves the rest as grass.
