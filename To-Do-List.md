@@ -120,6 +120,7 @@
 1. Use flat, wide, grassy, tall or short SNOT parking lots? [see the studies folder for examples]
 1. Airport is maybe too long. Ideally you should be able to wind a road around the outside of it.
 1. Need to map out and plan the actual bus routes, then update the positions of the bus stops accordingly.
+1. Need a bus depot.
 1. Phase out European-style road signs in favor of custom non-TLG American-style road signs (or vice versa).
 1. Maybe there is some way to have SNOT roads that are 8 LDU below the ground level. Maybe. But that would eliminate the nice yellow edge lines along curbs.
 1. <s>Maybe there is a compromise between the current wide streets and sidewalks and Datsville's earlier narrow streets and sidewalks. For instance, the sidewalk widths could be reduced to a width of 4 studs. Maybe. This would require reorienting all the buildings and adding strips of grass to fill the new space. It would also leave weird "hooks" at some intersections, such as where a street meets a parking lot.</s>
