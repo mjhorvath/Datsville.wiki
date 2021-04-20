@@ -213,3 +213,4 @@
 1. In the model map, use a script to place the text labels based on the models' coordinates. Need to write a tool to generate a list of model coordinates.
 1. The tool "model_table_generator.hta" doesn't actually require a GUI. With some tweaking it could be made to run from the command line.
 1. Rewrite the WScript tools in Python so that MS Windows is not needed to run them. There may be a speed boost too.
+1. Figure out how to calculate the revision number from the revision hash, and vice versa.
