@@ -43,7 +43,7 @@
 1. <s>The grocery store needs some parking spaces.</s>
 1. <s>Not sure what "t04i1304.dat" and "t04o1304.dat" are for. Can they be safely deleted?</s>
 1. <s>Why are "dx900.dat" and "dx901.dat" needed? Also "camera.dat" and "look_at.dat".</s>
-1. Datsville has a radio tower, but no radio station. [could repurpose the telephone exchange for this]
+1. Datsville has a FM radio tower, but no FM radio station. [could repurpose the telephone exchange for this]
 1. <s>Add sewer drains to SNOT roads.</s>
 1. <s>Replace any road baseplates that still might exist with SNOT roads.</s>
 1. <s>The city needs fire hydrants.</s>
