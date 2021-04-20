@@ -126,7 +126,7 @@
 1. <s>I kind of think the larger version of the habidome looks better than the small one.</s> [changed my mind]
 1. Some of the longer parking lots need arrows painted on them to indicate which direction to enter and exit. [partially completed]
 1. <s>The slopes used in railroad crossings are not wide enough to fully cover the SNOT roads. Maybe I can use large tiles attached to hinges instead? 6x6 seems to be the largest tile brick.</s>
-1. Once more people start submitting residential buildings, maybe move the mining facility outside of town, and put the new buildings in the location it currently occupies.
+1. Once more people start submitting more residential buildings, maybe move the mining facility outside of town, and put the new residential buildings in the location it currently occupies.
 1. Need power lines and utility poles. Need to figure out a realistic route that the power lines should follow.
 1. <s>Shopping center may need to be rotated 180 degrees.</s>
 1. <s>Road by shopping center has a few missing bricks.</s>
