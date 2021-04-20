@@ -5,7 +5,6 @@
 1. Create a collection of helper scripts to make it easy to generate renderings, animations, panoramas and so forth using POV-Ray and/or other modeling/rendering packages. 
 1. Streamline the model submission process so that new content can be added quickly and easily. 
 1. <s>Create one or more virtual Web tours, a role-playing game, or an interactive map.</s> (Maybe a cross between SimCity and Google Maps?)
-1. Convert the WScript tools to Python so that people don't need MS Windows to run them. There may be a speed boost too.
 1. Maybe switch to a non-commercial license.
 
 
@@ -213,4 +212,5 @@
 1. <s>Test how well the interactive town map behaves on touchscreen devices.</s> [controls seem to work okay, text is too small though]
 1. Need to write a tool that can split, move and join sub-models of the top layers depending on the sub-models' coordinates.
 1. In the model map, use a script to place the text labels based on the models' coordinates. Need to write a tool to generate a list of model coordinates.
-1. The script "model_table_generator.hta" doesn't actually require a GUI. It could be made to run from the command line.
+1. The tool "model_table_generator.hta" doesn't actually require a GUI. It could be made to run from the command line.
+1. Convert the WScript tools to Python so that MS Windows is not needed to run them. There may be a speed boost too.
