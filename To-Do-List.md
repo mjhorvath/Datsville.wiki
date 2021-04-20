@@ -213,3 +213,4 @@
 1. <s>Test how well the interactive town map behaves on touchscreen devices.</s> [controls seem to work okay, text is too small though]
 1. Need to write a tool that can split, move and join sub-models of the top layers depending on the sub-models' coordinates.
 1. In the model map, use a script to place the text labels based on the models' coordinates. Need to write a tool to generate a list of model coordinates.
+1. The script "model_table_generator.hta" doesn't actually require a GUI. It could be made to run from the command line.
