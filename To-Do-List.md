@@ -207,6 +207,6 @@
 
 ## Other
 
-1. Maybe add a "minimap" showing your position to the high resolution render page.
-1. Double check how high resolution render page behaves on touchscreen devices.
-1. Need to write a tool that can join all sub-models of one of the top layers and then split them again depending on the sub-models' coordinates.
+1. Maybe add a "minimap" showing your position to the interactive town map.
+1. <s>Test how well the interactive town map behaves on touchscreen devices.</s> [controls seem to work okay, text is too small though]
+1. Need to write a tool that can split, move and join sub-models of the top layers depending on the sub-models' coordinates.
