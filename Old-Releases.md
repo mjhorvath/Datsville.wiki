@@ -1,7 +1,7 @@
 ### Revision codes
 
-* rev006.xxx or GH2 = Michael Horvath (GitHub again)
-* rev005.xxx or GH = Michael Horvath (GitHub)
+* rev006.xxx or GH2 = Michael Horvath (GitHub #2)
+* rev005.xxx or GH1 = Michael Horvath (GitHub #1)
 * rev004.xxx or SF = Michael Horvath (SourceForge)
 * rev003.xxx or GC = Michael Horvath (Google Code)
 * rev002.xxx or TE = Tore Eriksson
