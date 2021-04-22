@@ -187,7 +187,7 @@
 1. The "terrain_studder" program only works properly with meshes that are scaled to regular studs and plates, not baseplates. I need to come up with some way to cast a ray at the terrain instead of relying on triangle vertices to figure out whether the terrain is flat.
 1. The current terrain model is scaled vertically in the LDR file. Should regenerate the mesh at the correct scale instead.
 1. Can I texture map the terrain?
-1. The terrain is currently translated by -2400 units in the X direction. I should leave the terrain at <0,0,0> and translate all the town objects by +2400 units in the X direction instead.
+1. <s>The terrain is currently translated by -2560 units in the Z direction. I should leave the terrain at <0,0,0> and translate all the town objects by +2560 units in the Z direction instead.</s>
 1. Create water ripples where the water meets the shoreline. I can probably do this in POV-Ray, then export a bitmap and convert the bitmap to an LDraw model.
 1. Populate the terrain with randomly placed trees and shrubs. Can do this in POV-Ray, then export a list of coordinates.
 
