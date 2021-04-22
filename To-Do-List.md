@@ -4,7 +4,7 @@
 1. Determine if any additional model/sub-model organizational steps are needed. 
 1. Create a collection of helper scripts to make it easy to generate renderings, animations, panoramas and so forth using POV-Ray and/or other modeling/rendering packages. 
 1. Streamline the model submission process so that new content can be added quickly and easily. 
-1. Create one or more virtual Web tours, a role-playing game, or an interactive map. [I started created an interactive town map and a CRPG in RPG Maker]
+1. Create one or more virtual Web tours, a role-playing game, or an interactive map. [I started created an interactive town map in HTML and a CRPG in RPG Maker]
 
 
 ## Models
