@@ -13,5 +13,6 @@ Further development of Datsville has stalled somewhat mainly due to the size of 
 3. Additionally.
 	1. MLCad does not support nested MPD files. It will throw an error and complain each time it encounters one, leading to potentially dozens of dialog windows that you have to click through.
 	2. Program #1 may have features A, B and C; Program #2 may have feature D; Program #3 may have features E and F. It is very frustrating to have to juggle all these different programs. For a large project this means *a lot* of extra busy work.
+	3. MPDCenter asks to set the name/description of every sub-model. Datsville has over a 1000 sub-models. That's a lot of mouse-clicks!
 
 Fortunately, Datsville is built in sections and layers, so you can edit different portions of the model separately and individually. But editing and viewing the model as a whole is still very difficult.
