@@ -207,7 +207,7 @@
 1. <s>Turn on focal blur.</s>
 1. <s>Use textures for the sky instead of a solid color.</s> [the texture is automatically generated based on the sun position]
 1. Use volumetric clouds.
-1. Find a cheap server farm to render the scenes.
+1. Find a cheap server farm to render the scenes. [I have experimented with Microsoft Azure, but have not networked multiple virtual machines together to act as a server farm]
 1. I have updated the file names to a new revision naming scheme, but the object identifiers inside those files have not been updated as well.
 
 
