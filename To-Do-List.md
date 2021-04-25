@@ -71,7 +71,7 @@
 1. <s>Fire hydrants, trash cans and bus stops need to be aligned with the tile grid.</s>
 1. <s>Move fire hydrants etc. to overlayer.</s>
 1. <s>Move street signs to overlayer.</s>
-1. <s>Copy temple trees to a new type of tree.</s>
+1. <s>Copy Buddhist shrine trees to a new type of tree.</s>
 1. <s>Runway needs blinky lights.</s>
 1. <s>Airport runway is too narrow.</s>
 1. <s>Railroad crossing hardware needs to be moved to the top layer.</s>
@@ -122,8 +122,8 @@
 1. Need power lines and utility poles. Need to figure out a realistic route that the power lines should follow.
 1. <s>Shopping center may need to be rotated 180 degrees.</s>
 1. <s>Road by shopping center has a few missing bricks.</s>
-1. <s>Buddhist temple should be lowered 1 plate.</s> [Added some rounded plates below the statues instead.]
-1. <s>Guards and priest at Buddhist temple are misaligned.</s>
+1. <s>Buddhist shrine should be lowered 1 plate.</s> [Added some rounded plates below the statues instead.]
+1. <s>Guards and priest at Buddhist shrine are misaligned.</s>
 1. <s>Foul line posts on baseball field should be exactly in line with white foul lines.</s>
 1. <s>Bike path may be misaligned. Need to double-check. The rest stop in the renaissance park is off by a bit compared to the path too.</s>
 1. Clear some space in the corn field around the buffalo. Maybe create a meandering path of trampled corn.
@@ -138,7 +138,7 @@
 1. Traffic lights, street lights, street signs, trash cans and fire hydrants should maybe all be colinear. This means traffic lights move inward 1/2 stud. Fire hydrants, trash cans and street lights move outward 1 stud. Street signs look okay. [or maybe not]
 1. <s>One of the white police vans is missing some bricks on its side.</s>
 1. <s>Add another umpire next to first base on the baseball field.</s>
-1. <s>Animal exhibit uses some illegal construction techniques. It is also in a bad location outside of town. Fix the issues, and move it next to the stadium and temple maybe.</s>
+1. <s>Animal exhibit uses some illegal construction techniques. It is also in a bad location outside of town. Fix the issues, and move it next to the stadium and shrine maybe.</s>
 1. <s>Move the Buddhist temple closer to the edges of the lot.</s>
 1. <s>Maybe move the habidome across the river near where the animal exhibit is currently.</s>
 1. <s>Blue bulldozer should have rocks in shovel.</s>
