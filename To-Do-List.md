@@ -139,8 +139,8 @@
 1. <s>One of the white police vans is missing some bricks on its side.</s>
 1. <s>Add another umpire next to first base on the baseball field.</s>
 1. <s>Animal exhibit uses some illegal construction techniques. It is also in a bad location outside of town. Fix the issues, and move it next to the stadium and temple maybe.</s>
-1. <s>Move the Buddhist temple closer to the edges of the lot.</s> [done]
-1. <s>Maybe move the habidome across the river near where the animal exhibit is currently.</s> [done]
+1. <s>Move the Buddhist temple closer to the edges of the lot.</s>
+1. <s>Maybe move the habidome across the river near where the animal exhibit is currently.</s>
 1. <s>Blue bulldozer should have rocks in shovel.</s>
 1. <s>Maybe move Anders's house to where the habidome is now.</s> [decided to leave the building as it is]
 1. Would like to repurpose the domed police station as Space Command or something, but I don't have permission of the original creator.
