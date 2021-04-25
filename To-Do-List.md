@@ -12,7 +12,6 @@
 1. Moving vehicles should contain drivers. [ongoing]
 1. Building models should include interior details such as beds, appliances, stairs, etc. wherever possible. [ongoing]
 1. Models should not contain part primitives. Part primitives should be replaced with official parts when they become available, or copied into a new file or sub-model of an MPD file. [ongoing]
-1. All baseplates should be replaced with SNOT roads or regular plates, with the exception of the pink, teal and brown "guide" baseplates used for orienting the other models. [ongoing]
 1. Building, vehicle and minifigure models should be centered and sitting upon the origin. Use "axis_32s.dat" too help orient models. [ongoing]
 1. Strip all vehicles and pedestrians from the building models and add them to the traffic layer. [ongoing]
 1. Traffic layer needs to be gone over again to make sure cars and pedestrians are standing correctly on the ground, sitting on the grass, etc. [ongoing]
@@ -36,14 +35,11 @@
 1. <s>Replace petrol station's baseplates with SNOT roads.</s>
 1. <s>The cell tower looks more like a tornado siren. Repurpose and rename?</s>
 1. Make sure all "boxed" parts have edge lines. It's possible Tore Eriksson's boxed parts all had edge lines, and that I overrode them with my own edge line-less parts mistakenly.
-1. Need to consider again which versions/revisions of Mike Gallagher's SNOT roads to base ours upon. He has created several. Some versions feature blue wheelchair ramps for instance.
 1. <s>Baseball players are missing from the baseball field.</s>
 1. <s>The grocery store needs some parking spaces.</s>
 1. <s>Not sure what "t04i1304.dat" and "t04o1304.dat" are for. Can they be safely deleted?</s>
 1. <s>Why are "dx900.dat" and "dx901.dat" needed? Also "camera.dat" and "look_at.dat".</s>
 1. Datsville has a FM radio tower, but no FM radio station. [could repurpose the telephone exchange for this]
-1. <s>Add sewer drains to SNOT roads.</s>
-1. <s>Replace any road baseplates that still might exist with SNOT roads.</s>
 1. <s>The city needs fire hydrants.</s>
 1. <s>There are still some TLG-designed or inspired models that (unfortunately) need to be removed.</s>
 1. <s>I am thinking about changing the asphalt color from black to dark gray, and the sidewalk color from white to light gray. Those colors would look a little more urban or more realistic. But I'm not sure an urban look is really desirable. Note also that the earliest designs for Datsville featured black roads with white sidewalks.</s>
@@ -98,7 +94,6 @@
 1. <s>Arrow road construction signs need to be moved to the streets overlayer.</s>
 1. <s>Shopping center and pizza place parking lots should be converted to SNOT like the other roads.</s>
 1. <s>Shopping center should be raised by 8 LDU.</s>
-1. <s>Parking lot areas should be SNOT like MG's SNOT roads.</s>
 1. Maybe replace "building_024_andershouse.ldr" since it is out-of-scale. But you could argue buildings like the post office are out-of-scale too.
 1. <s>Or, scale "building_024_andershouse.ldr" up to its correct size/scale.</s> [decided not to]
 1. The model "building_024_andershouse.ldr" is missing a few bricks.
@@ -114,17 +109,15 @@
 1. High school needs classrooms, teachers and students.
 1. <s>High school needs a parking lot.</s>
 1. Need a farm across the river. [corn crops have been planted, still need a farm house]
-1. <s>Shopping center is maybe too wide, requiring modifications to the adjacent SNOT roads.</s>
-1. Use flat, wide, grassy, tall or short SNOT parking lots? [see the studies folder for examples]
+1. <s>Shopping center is maybe too wide, requiring modifications to the adjacent SNOT roads.</s> [this is no longer true]
 1. Airport is maybe too long. Ideally you should be able to wind a road around the outside of it.
 1. Need to map out and plan the actual bus routes, then update the positions of the bus stops accordingly.
 1. Need a bus depot.
 1. Phase out European-style road signs in favor of custom non-TLG American-style road signs (or vice versa).
-1. Maybe there is some way to have SNOT roads that are 8 LDU below the ground level. Maybe. But that would eliminate the nice yellow edge lines along curbs.
 1. <s>Maybe there is a compromise between the current wide streets and sidewalks and Datsville's earlier narrow streets and sidewalks. For instance, the sidewalk widths could be reduced to a width of 4 studs. Maybe. This would require reorienting all the buildings and adding strips of grass to fill the new space. It would also leave weird "hooks" at some intersections, such as where a street meets a parking lot.</s>
 1. <s>I kind of think the larger version of the habidome looks better than the small one.</s> [changed my mind]
 1. Some of the longer parking lots need arrows painted on them to indicate which direction to enter and exit. [partially completed]
-1. <s>The slopes used in railroad crossings are not wide enough to fully cover the SNOT roads. Maybe I can use large tiles attached to hinges instead? 6x6 seems to be the largest tile brick.</s>
+1. <s>The slopes used in railroad crossings are not wide enough to fully cover the SNOT roads. Maybe I can use large tiles attached to hinges instead? 6x6 seems to be the largest tile part.</s>
 1. Once more people start submitting more residential buildings, maybe move the mining facility outside of town, and put the new residential buildings in the location it currently occupies.
 1. Need power lines and utility poles. Need to figure out a realistic route that the power lines should follow.
 1. <s>Shopping center may need to be rotated 180 degrees.</s>
@@ -138,13 +131,10 @@
 1. Radio tower needs cables/lines and maybe some dishes.
 1. <s>Bicyclist needs to be moved over 1/2 a stud.</s>
 1. <s>The bait shop may not be aligned correctly with the surrounding terrain. Need to double check.</s>
-1. <s>Pieces in the new diagonal SNOT road model overlap the regular SNOT road models when joining them.</s>
 1. <s>The sidewalks and driveways use a light bluish gray color, whereas most buildings just use a light gray color. These two colors don't match very well.</s>
-1. Crosswalks/sidewalks should be made wheelchair accessible. Mike Gallagher has made some SNOT roads that are like this.
 1. There need to be more fire hydrants.
 1. <s>Should put traffic into zones, just like streets.</s>
 1. <s>Some of the baseball players are clipping into the ground.</s>
-1. The sidewalks in "snotroad_45degree_curve_right.ldr" and "snotroad_45degree_curve_left.ldr" are too wide.
 1. Traffic lights, street lights, street signs, trash cans and fire hydrants should maybe all be colinear. This means traffic lights move inward 1/2 stud. Fire hydrants, trash cans and street lights move outward 1 stud. Street signs look okay. [or maybe not]
 1. <s>One of the white police vans is missing some bricks on its side.</s>
 1. <s>Add another umpire next to first base on the baseball field.</s>
@@ -163,11 +153,9 @@
 1. <s>Lot attached to gas station should use the SNOT road corners instead of the rounded plate.</s>
 1. <s>Place an alligator on the sand bar in the middle of the river.</s>
 1. <s>Boats may be floating above river surface. Need to double check.</s>
-1. Maybe switch to version SP05 of Mike Gallagher's SNOT roads if possible.
 1. Maybe replace curved drive near stadium with an additional parking lot.
 1. <s>One of the white painted homes is used twice.</s>
 1. <s>Move the belvedere to one of the parks.</s>
-1. <s>SNOT roads need technic pins to hold themselves together.</s>
 1. <s>Replace all "neutral" coloring on vehicles and pedestrians with actual colors.</s> [I deleted some duplicates with passengers in them instead of replacing them]
 1. Remove street lamps from around mining storage facility.
 1. Pedestrian walk light signals don't always match the actual crosswalks.
@@ -179,6 +167,22 @@
 1. <s>Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too. Would need a way to prevent numbers from overlapping.</s> [this is all done in POV-Ray now using data arrays]
 1. Rail parts use regular light and dark gray instead of bluish light and dark gray.
 1. Maybe replace underscores with dashes in model file names.
+
+
+# SNOT roads
+
+1. All road baseplates should be replaced with SNOT roads or regular plates, with the exception of the pink, teal and brown "guide" baseplates used for orienting the other models. [ongoing]
+1. Need to consider again which versions/revisions of Mike Gallagher's SNOT roads to base ours upon. He has created several. Some versions feature blue wheelchair ramps for instance.
+1. <s>Add sewer drains to SNOT roads.</s>
+1. <s>Replace any road baseplates that still might exist with SNOT roads.</s>
+1. Maybe switch to version SP05 of Mike Gallagher's SNOT roads if possible.
+1. <s>SNOT roads need technic pins to hold themselves together.</s>
+1. <s>Parking lot areas should be SNOT like MG's SNOT roads.</s>
+1. Use flat, wide, grassy, tall or short SNOT parking lots? [see the studies folder for examples]
+1. Maybe there is some way to have SNOT roads that are 8 LDU below the ground level. Maybe. But that would eliminate the nice yellow edge lines along curbs.
+1. The sidewalks in "snotroad_45degree_curve_right.ldr" and "snotroad_45degree_curve_left.ldr" are too wide.
+1. <s>Pieces in the new diagonal SNOT road model overlap the regular SNOT road models when joining them.</s>
+1. Crosswalks/sidewalks should be made wheelchair accessible. Mike Gallagher has made some SNOT roads that are like this.
 
 
 ## Terrain
