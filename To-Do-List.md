@@ -169,7 +169,7 @@
 1. Maybe replace underscores with dashes in model file names.
 
 
-# SNOT roads
+## SNOT roads
 
 1. All road baseplates should be replaced with SNOT roads or regular plates, with the exception of the pink, teal and brown "guide" baseplates used for orienting the other models. [ongoing]
 1. Need to consider again which versions/revisions of Mike Gallagher's SNOT roads to base ours upon. He has created several. Some versions feature blue wheelchair ramps for instance.
