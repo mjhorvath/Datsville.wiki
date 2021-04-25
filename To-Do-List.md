@@ -164,7 +164,7 @@
 1. <s>Need curved rail pieces with track ballast underneath.</s>
 1. Want a skateboard park in industrial area.
 1. <s>Red fence around airport should be facing inward.</s>
-1. <s>Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too. Would need a way to prevent numbers from overlapping.</s> [this is all done in POV-Ray now using data arrays]
+1. <s>Maybe the block/building/sector numbers could be moved to the sub-model files. There would need to be some way of turning them on and off. If they could rotate automatically to face the camera, that would be great too. Would need a way to prevent numbers from overlapping.</s> [this is done in POV-Ray now using arrays]
 1. Rail parts use regular light and dark gray instead of bluish light and dark gray.
 1. Maybe replace underscores with dashes in model file names.
 
@@ -193,7 +193,7 @@
 1. Can I texture map the terrain?
 1. <s>The terrain is currently translated by -2560 units in the Z direction. I should leave the terrain at <0,0,0> and translate all the town objects by +2560 units in the Z direction instead.</s>
 1. Create water ripples where the water meets the shoreline. I can probably do this in POV-Ray, then export a bitmap and convert the bitmap to an LDraw model.
-1. Populate the terrain with randomly placed trees and shrubs. [can do this in POV-Ray, then export a list of coordinates]
+1. Populate the terrain with randomly placed trees and shrubs. [can do this all in POV-Ray, then export a list of coordinates]
 1. Optional texture showing elevation contour lines.
 
 
