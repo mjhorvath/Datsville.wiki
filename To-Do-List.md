@@ -126,7 +126,7 @@
 1. <s>Guards and priest at Buddhist shrine are misaligned.</s>
 1. <s>Foul line posts on baseball field should be exactly in line with white foul lines.</s>
 1. <s>Bike path may be misaligned. Need to double-check. The rest stop in the renaissance park is off by a bit compared to the path too.</s>
-1. Clear some space in the corn field around the buffalo. Maybe create a meandering path of trampled corn.
+1. Clear some space in the corn field from around the buffalo. Maybe create a meandering path of trampled corn leading up to it.
 1. Grass should maybe be 1 plate higher than sidewalks.
 1. Radio tower needs cables/lines and maybe some dishes.
 1. <s>Bicyclist needs to be moved over 1/2 a stud.</s>
@@ -157,7 +157,7 @@
 1. <s>One of the white painted homes is used twice.</s>
 1. <s>Move the belvedere to one of the parks.</s>
 1. <s>Replace all "neutral" coloring on vehicles and pedestrians with actual colors.</s> [I deleted some duplicates with passengers in them instead of replacing them]
-1. Remove street lamps from around mining storage facility.
+1. Remove street lamps from around the mining storage facility area.
 1. Pedestrian walk light signals don't always match the actual crosswalks.
 1. <s>Streets should be painted with solid line where cars are supposed to stop at a traffic light.</s>
 1. Want a foot bridge connecting parks on both sides of the river.
