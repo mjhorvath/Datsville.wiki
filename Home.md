@@ -13,6 +13,7 @@ Welcome to the Datsville wiki!
 * [Lost Models](https://github.com/mjhorvath/Datsville/wiki/Lost-Models)
 * [Model Changes](https://github.com/mjhorvath/Datsville/wiki/Model-Changes)
 * [Model Table](https://mjhorvath.github.io/Datsville/docs/model-table/model-table.html)
+* [Model Tree](https://mjhorvath.github.io/Datsville/docs/model-tree/model-tree.html)
 * [Old Releases](https://github.com/mjhorvath/Datsville/wiki/Old-Releases)
 * [Parts Lists](https://mjhorvath.github.io/Datsville/docs/parts-lists/parts-lists.html)
 * [POV-Ray Notes](https://github.com/mjhorvath/Datsville/wiki/POV-Ray-Notes)
@@ -24,3 +25,4 @@ Welcome to the Datsville wiki!
 * [Model Maps](https://mjhorvath.github.io/Datsville/docs/model-maps/model-maps.html)
 * [Street Maps](https://mjhorvath.github.io/Datsville/docs/street-maps/street-maps.html)
 * [Town Views](https://mjhorvath.github.io/Datsville/docs/town-views/town-views.html)
+* [Showcases](https://mjhorvath.github.io/Datsville/docs/showcases/showcases.html)
