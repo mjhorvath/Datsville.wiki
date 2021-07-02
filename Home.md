@@ -21,8 +21,8 @@ Welcome to the Datsville wiki!
 
 ## Renders
 
-* [Interactive Town Map](https://mjhorvath.github.io/Datsville/docs/interactive-town-map/interactive-town-map.html)
-* [Model Maps](https://mjhorvath.github.io/Datsville/docs/model-maps/model-maps.html)
-* [Street Maps](https://mjhorvath.github.io/Datsville/docs/street-maps/street-maps.html)
-* [Town Views](https://mjhorvath.github.io/Datsville/docs/town-views/town-views.html)
-* [Showcases](https://mjhorvath.github.io/Datsville/docs/showcases/showcases.html)
+* [Interactive Town Map](https://mjhorvath.github.io/Datsville/renders/interactive-town-map/interactive-town-map.html)
+* [Model Maps](https://mjhorvath.github.io/Datsville/renders/model-maps/model-maps.html)
+* [Street Maps](https://mjhorvath.github.io/Datsville/renders/street-maps/street-maps.html)
+* [Town Views](https://mjhorvath.github.io/Datsville/renders/town-views/town-views.html)
+* [Model Showcases](https://mjhorvath.github.io/Datsville/renders/model-showcases/model-showcases.html)
